@@ -2,7 +2,9 @@
 _Digital Input/Output using Buttons and LEDs_
 
 code:
-`const int buttonBlack = 2;     // the number of the pushbutton pin
+
+`
+const int buttonBlack = 2;     // the number of the pushbutton pin
 const int buttonWhite = 4;
 const int ledSilver =  8;      // the number of the LED pin
 const int ledGold =  11;
